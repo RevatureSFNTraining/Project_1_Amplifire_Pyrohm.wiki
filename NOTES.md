@@ -26,27 +26,27 @@
 
 # 9/14/21
 ## Notes
-    William 
+    William worked on practicing VF, HTML, CSS, and JS and worked on project 1 a little bit.
 
-    Matthew 
+    Matthew worked on studying for QC and started working on project.
 
-    John 
+    John worked on visual force page.
 
-    Zabian 
+    Zabian has been preparing for QC and getting setup for Project 1.
 
-    Julius 
+    Julius studied old content for QC.
 
-    Veselin
+    Veselin studied for QC, went over stuff from week 3 and 4.
 
 ## To-Do
-    William 
+    William is going to work on cleaning up my org for project 1 and work on project 1.
 
-    Matthew 
+    Matthew is going to continue working on project 1.
 
-    John 
+    John is going to push changes to repository and continue trailheads.
 
-    Zabian 
+    Zabian is going to work on studying and project 1.
 
-    Julius 
+    Julius is going to start working on the VF page for project 1.
 
-    Veselin
+    Veselin plans to get more familiar with my org for project 1.
