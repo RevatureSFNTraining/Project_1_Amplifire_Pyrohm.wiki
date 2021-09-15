@@ -50,3 +50,29 @@
     Julius is going to start working on the VF page for project 1.
 
     Veselin plans to get more familiar with my org for project 1.
+
+# 9/15/21
+## Notes
+    William worked on setting up local github repository and setting up vscode for project 1 and started his VF page.
+
+    Matthew 
+
+    John 
+
+    Zabian 
+
+    Julius 
+
+    Veselin 
+
+## To-Do
+    William is going to work on getting a basic framework for VF page completed by the end of the day.
+
+    Matthew 
+    John 
+
+    Zabian 
+
+    Julius 
+
+    Veselin 
