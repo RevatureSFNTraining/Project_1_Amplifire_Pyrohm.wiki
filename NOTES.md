@@ -55,24 +55,25 @@
 ## Notes
     William worked on setting up local github repository and setting up vscode for project 1 and started his VF page.
 
-    Matthew 
+    Matthew studied and worked on preparation for visualforce.
 
-    John 
+    John set up the repository with teamates. worked on visual force page.
 
-    Zabian 
+    Zabian working on VF page and worked on trailheads.
 
-    Julius 
+    Julius worked on VF page.
 
-    Veselin 
+    Veselin studied focus on force, and worked on some trailheads.
 
 ## To-Do
     William is going to work on getting a basic framework for VF page completed by the end of the day.
 
-    Matthew 
-    John 
+    Matthew is going to work on his project VF page.
 
-    Zabian 
+    John  figure out how to use the repository after cloning.
 
-    Julius 
+    Zabian is going to continue working on VF page and trailheads.
 
-    Veselin 
+    Julius is going to figure out how to put the vfpage on the experience cloud website.
+
+    Veselin is going to work on trailheads and project 1.
