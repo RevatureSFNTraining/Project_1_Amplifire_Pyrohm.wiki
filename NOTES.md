@@ -70,10 +70,37 @@
 
     Matthew is going to work on his project VF page.
 
-    John  figure out how to use the repository after cloning.
+    John is going to figure out how to use the repository after cloning.
 
     Zabian is going to continue working on VF page and trailheads.
 
     Julius is going to figure out how to put the vfpage on the experience cloud website.
 
     Veselin is going to work on trailheads and project 1.
+
+# 9/16/21
+## Notes
+    William worked on getting a basic VF page for project 1 done.
+
+    Matthew Studied tests, worked with John on project.
+
+    John worked on VF Page. Integrated utility first CSS into VF Page.
+
+    Zabian worked on visualforce page.
+
+    Julius studied results of practice ADM exam.
+
+    Veselin studied on focus on force.
+
+## To-Do
+    William is going to put some unique functionality on my VF page and study for the next practice exam.
+
+    Matthew is going to continue working on the project.
+
+    John is going to integrate more features into VF Page.
+
+    Zabian is going to continue working on the VF page for project 1.
+
+    Julius is going to figure out how to modify records with VF page.
+
+    Veselin is going to start working on vf page.
