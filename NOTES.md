@@ -104,3 +104,30 @@
     Julius is going to figure out how to modify records with VF page.
 
     Veselin is going to start working on vf page.
+
+# 9/16/21
+## Notes
+    William worked on figuring out functionality for VF page and studied for Cert.
+
+    Matthew did a bunch of trailheads.
+
+    John worked on project. Figuring out how to make api calls.
+
+    Zabian worked on more visualforce trailheads.
+
+    Julius fixed experience cloud and added VF tabs to project.
+
+    Veselin worked on my visualforce page.
+
+## To-Do
+    William is going to work on finishing up VF Page and adding it to the experience cloud.
+
+    Matthew is going to study for the admin cert and work on the project.
+
+    John is going to studying for adm. Integrating animation into project.
+
+    Zabian is going to add some style to my visualforce page.
+
+    Julius is going to add something fancy to VF transaction page.
+
+    Veselin is going to keep working on the page.
