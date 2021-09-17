@@ -105,7 +105,7 @@
 
     Veselin is going to start working on vf page.
 
-# 9/16/21
+# 9/17/21
 ## Notes
     William worked on figuring out functionality for VF page and studied for Cert.
 
