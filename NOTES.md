@@ -132,31 +132,32 @@
 
     Veselin is going to keep working on the page.
 
-# 9/20/21
+
+# 9/22/21
 ## Notes
-    William put some finishing touches on his VF page and started testing. Studied for the cert and did a lot of trailheads
+    William 
 
-    Matthew studied for Admin Certification, took third exam. Studied for tests today. Did project work..
+    Matthew 
 
-    John worked on project and seeded employees.
+    John
 
-    Zabian worked on project (adding more functionality) and studied for the exam.
+    Zabian 
 
-    Julius  made custom controller to add multiple tables to VF page and figured out styling the table.
+    Julius  
 
-    Veselin worked on the visualforce pages, need to implement tests, studied for exams, test.
+    Veselin 
 
 ## To-Do
-    William study, finish up testing and page. Work on getting ready for the presentation.
+    William 
 
-    Matthew is going to study for the admin cert and work on the project.
+    Matthew 
 
-    John is going to study for qc and finish up project.
+    John 
 
-    Zabian starts testing and prepare for QC and Certification.
+    Zabian 
 
-    Julius is going to finish VF page functionality and study for QC.
+    Julius 
 
-    Veselin is going to study for qc and finish up tests.
+    Veselin 
 
 
