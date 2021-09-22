@@ -135,29 +135,29 @@
 
 # 9/22/21
 ## Notes
-    William 
+    William  worked on finishing up the project. 
 
-    Matthew 
+    Matthew worked on project
 
-    John
+    John finished Project and worked on testing.
 
-    Zabian 
+    Zabian worked on finishing project
 
-    Julius  
+    Julius  finished project
 
-    Veselin 
+    Veselin worked on project, studied for the adm cert
 
 ## To-Do
-    William 
+    William study for admin cert
 
-    Matthew 
+    Matthew study for admin cert
 
-    John 
+    John  study for ADM and take more practice exams
 
-    Zabian 
+    Zabian  finish testing
 
-    Julius 
+    Julius study for the cert
 
-    Veselin 
+    Veselin going to study for the adm cert
 
 
