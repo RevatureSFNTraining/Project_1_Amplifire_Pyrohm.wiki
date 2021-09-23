@@ -162,28 +162,28 @@
 
 # 9/23/21
 ## Notes
-    William  . 
+    William studied for adm practice exam and thought about p2. 
 
-    Matthew 
+    Matthew studied for exam
 
-    John 
+    John  studied for adm and worked on aura trailheads.
 
-    Zabian 
+    Zabian studied more for the adm
 
-    Julius  
+    Julius  studied for the adm cert
 
     Veselin studied for adm cert
 
 ## To-Do
-    William 
+    William get a list of features to give to Alchemy for p2, study more for the adm, and study for exams next week.
 
-    Matthew 
+    Matthew prepare for upcoming exams and  P2
 
-    John 
+    John takes practice exam and start p2.
 
-    Zabian  
+    Zabian  need to take the next practice test and prepare for p2
 
-    Julius 
+    Julius takes the adm
 
     Veselin study for exam, take one till end of the day
 
