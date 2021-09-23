@@ -160,4 +160,31 @@
 
     Veselin going to study for the adm cert
 
+# 9/23/21
+## Notes
+    William  . 
+
+    Matthew 
+
+    John 
+
+    Zabian 
+
+    Julius  
+
+    Veselin studied for adm cert
+
+## To-Do
+    William 
+
+    Matthew 
+
+    John 
+
+    Zabian  
+
+    Julius 
+
+    Veselin study for exam, take one till end of the day
+
 
